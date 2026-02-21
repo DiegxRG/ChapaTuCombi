@@ -1,0 +1,55 @@
+﻿Reading image with Jimp to remove background...
+node : TypeError: 
+Jimp.read is not a 
+function
+At line:1 char:1
++ node process-logo.js 
+> logo-log.txt 2>&1; 
+cat logo-log.txt
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (TypeError: Ji   
+ mp.read is not a f    
+unction:String) []    
+, RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+    at processLogo (C:\
+Users\diego\Desktop\Cha
+paTuCombi-APP\process-l
+ogo.js:11:30)
+    at 
+Object.<anonymous> (C:\
+Users\diego\Desktop\Cha
+paTuCombi-APP\process-l
+ogo.js:67:1)
+    at Module._compile 
+(node:internal/modules/
+cjs/loader:1761:14)
+    at Object..js (node
+:internal/modules/cjs/l
+oader:1893:10)
+    at Module.load (nod
+e:internal/modules/cjs/
+loader:1481:32)
+    at Module._load (no
+de:internal/modules/cjs
+/loader:1300:12)
+    at TracingChannel.t
+raceSync (node:diagnost
+ics_channel:328:14)
+    at wrapModuleLoad (
+node:internal/modules/c
+js/loader:245:24)
+    at Module.executeUs
+erEntryPoint [as 
+runMain] (node:internal
+/modules/run_main:154:5
+)
+    at node:internal/ma
+in/run_main_module:33:4
+7
